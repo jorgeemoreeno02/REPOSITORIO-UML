@@ -2,18 +2,18 @@
 Actividad entornos
 ```mermaid
 classDiagram
-  classProducto{
+  classProducto {
     -String nombre
     -double precioBase
     +Producto (String nombre, double precioBase)
     +getPrecioBase() double
 }
-  class calculadoraIVA{
+  class calculadoraIVA {
     -double IVA
     +calcularPrecioFinal(double precio) double
 }
 
-  class Main{
+  class Main {
     -double (args : String[]) void
 }
 
